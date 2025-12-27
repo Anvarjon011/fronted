@@ -1,0 +1,61 @@
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+
+img {
+    width: 400px;
+
+}
+
+
+
+.hamburger {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 500px;
+}
+
+button {
+    background-color: rgb(5, 154, 104);
+    color: aliceblue;
+    font-size: 18px;
+    height: 40px;
+    width: 200px;
+    border-radius: 25px;
+    border: none;
+
+}
+
+.jecco {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 500px;
+}
+
+.alpha {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 500px;
+
+
+}
+.zed {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 500px;
+}
+
+.moon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 500px;
+}
+

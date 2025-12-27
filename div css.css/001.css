@@ -1,0 +1,837 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.navbar{
+    display: flex;
+    height: 50px;
+}
+.navbar-chap{
+    flex: 1;
+    /* border: 1px solid black; */
+    display: flex;
+    
+}
+.navbar-chap-ichi{
+    display: flex;
+}
+.navbar-chap-ichi div{
+    padding: 13px 10px;
+    cursor: pointer;
+   
+}
+.navbar-chap-ichi :hover{
+    background-color: rgb(5, 152, 98);
+    color: white;
+}
+.navbar-input{
+   
+    display: flex;
+    align-items: center;
+}
+
+.navbar-input input{
+    width: 170px;
+    height: 36px;
+    border-radius: 25px;
+    border: 1px solid lightgray;
+}
+.navbar-ong{
+    flex: 1;
+    display: flex;
+    margin-left: 350px;
+    /* border: 1px solid red */
+    
+    
+
+}
+.navbar-ong-ichi{
+    display: flex;
+}
+/* .navbar-ong-ichi button{
+    
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 7px;
+  background-color: rgb(4, 170, 109);
+  color: white;
+} */
+
+
+.navbar-ong-ichi div{
+    padding: 13px 10px;
+    cursor: pointer;
+}
+.navbar-ong-ichi div:hover{
+    background-color: rgb(223, 224, 219);
+    border-radius: 25px;
+    /* height: 40px; */
+}
+
+
+
+
+
+
+.tutorials-logo{
+    display: flex;
+    align-items:center;
+    gap: 8px;
+   height: auto;
+}
+.logo{
+    width: 20px;
+}
+
+
+.navbar-uzun1{
+    
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(40, 42, 53);
+    /* height: 33px; */
+    color: white;
+    
+    cursor: pointer;
+}
+.navbar-uzun{
+    display: flex;
+    
+}
+
+
+.navbar-uzun div{
+    padding: 11px 8px;
+    font-size: 15px;
+    
+}
+.navbar-uzun div:hover{
+background-color: black;
+color: white
+}
+
+
+
+
+
+
+
+.input {
+   display: flex;
+}
+.input input{
+    height: 47.5px;
+    width: 400px;
+    border-top-left-radius: 25px;
+   border-bottom-left-radius: 25px;
+   border: 1px solid lightgray;
+   padding: 20px;
+}
+.input button{
+    height: 47px;
+    width: 100px;
+   border-top-left-radius: 0px;
+   border-bottom-left-radius: 0px;
+   background-color: rgb(5, 152, 98);
+   cursor: pointer;
+}
+.Learn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 500px;
+    gap: 10px;
+    flex-direction: column;
+}
+
+.html {
+    background-color: #D9EEE1;
+    height: 500px;
+    display: flex;
+    justify-content: center;
+    
+   
+
+    /* align-items: center; */
+}
+.html-ong img {
+    height: 400px;
+}
+button {
+    font-size: 18px;
+    height: 40px;
+    width: 200px;
+    border-radius: 25px;
+    border: none;
+    
+}
+
+
+.html-chap {
+    /* flex: 1; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: end;
+    gap: 15px;
+}
+.html-chap div {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    margin-right: 40px;
+}
+.html-ong {
+    /* flex: 1; */
+    display: flex;
+justify-content: center;
+    align-items: center;
+   margin-left: 40px;
+}
+.CSS{
+    background-color: rgb(255, 244, 163);
+    height: 500px;
+    display: flex;
+    justify-content: center;
+}
+.css-chap{
+    /* flex: 1; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: end;
+    gap: 15px;
+}
+.css-ong{
+   
+    /* flex: 1; */
+    display: flex;
+   align-items: center;
+   justify-content: center;
+   margin-left: 40px;
+}
+.css-chap div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-right: 40px;
+}
+.javascript{
+    background-color:  rgb(40, 42, 53);;
+    display: flex;
+    height: 500px;
+    justify-content: center;
+}
+.javascript-ong img{
+   width: 400px
+}
+.javascript-chap{
+   
+    /* flex: 1; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: end;
+    gap: 15px;
+}
+.javascript-ong{
+    /* flex: 1; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 40px;
+}
+.javascript-chap div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-right: 40px;
+}
+.paython{
+    display: flex;
+    height: 500px;
+    justify-content: center;
+
+}
+.paython-chap{
+    /* flex: 1; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: end;
+    gap: 15px;
+}
+.paython-ong {
+    /* flex: 1; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 40px;
+}
+.paython-chap div{
+ display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-right: 40px;
+}
+.sql{
+    display: flex;
+    height: 500px;
+    justify-content: center;
+background-color: rgb(150, 212, 212);
+
+}
+.sql-chap{
+    /* flex: 1; */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: end;
+    gap: 15px;
+
+}
+.sql-ong{
+     /* flex: 1; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-right: 40px;
+}
+.sql-chap div{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-left: 40px
+}
+.eng-asosiy {
+    background-color: rgb(40, 42, 53);
+    padding: 64px;
+    display: grid;
+    grid-template-areas: " a a ";
+    justify-content: center;
+    gap: 80px;
+   cursor: pointer;
+}
+.php {
+    background-color: rgb(255, 192, 199);
+    padding: 50px;
+    width: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    border-radius: 8px;
+}
+.php h1{
+    font-size: 40px;
+}
+.php p{
+    font-size: 20px;
+}
+.php button{
+    font-size: 18px;
+    height: 40px;
+    width: 200px;
+    border-radius: 25px;
+    background-color: rgb(40, 42, 53);
+    color: aliceblue;
+    cursor: pointer;
+}
+/* .c{
+   display: flex;
+   flex-direction: column;
+   align-items: center;
+   justify-content: center;
+   
+    gap: 30px;
+} */
+ .uzunchoq{
+    background-color:rgb(40, 42, 53);;
+    padding: 64px;
+    display: grid;
+    grid-template-areas: " a a ";
+    justify-content: center;
+    gap: 80px;
+ }
+ .c-ichi{
+    background-color: rgb(255, 192, 199);
+    padding: 50px;
+    width: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    border-radius: 8px;
+ }
+ .eng-kichkina{
+    background-color:rgb(40, 42, 53);;
+    padding: 64px;
+    display: grid;
+    grid-template-areas: " a a a a";
+    justify-content: center;
+    align-items: center;
+    gap: 80px;
+ }
+.eng-kichkina-ichi{
+    background-color: rgb(255, 192, 199);
+    padding: 30px;
+    width: 261px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    border-radius: 4px;
+}
+.eng-kichkina-ichi h1{
+    font-size: 30px;
+}
+.login-signup{
+    background-color: rgb(217, 238, 225);
+}
+ .login-signup-ichi{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    height: 1019.234375px;;
+ }
+ .login-signup-img{
+    width: 948px;
+    height: 596.046875px;
+ }
+ .login-signup-ichi button{
+    background-color: rgb(4, 170, 109);
+color: rgb(255, 255, 255);
+font-size: 20px;
+height: 52px;
+width: 300px;
+cursor: pointer;
+ }
+ .uzun-2{
+    background-color:rgb(40, 42, 53);;
+    padding: 64px;
+    display: grid;
+    grid-template-areas: " a a ";
+    justify-content: center;
+    gap: 80px;
+ }
+ .uzun-2-ichi{
+    background-color: rgb(255, 192, 199);
+    padding: 50px;
+    width: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    border-radius: 8px;
+    font-size: 16px;
+ }
+ .code-editor-asos{
+    background-color: rgb(40, 42, 53);
+ }
+ .code-editor-ichi{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+  height: 1018.229187px;
+   /* width: 2016px */
+ }
+ .code-editor-ichi img{
+    width: 942px;
+ }
+.cod-editor-buttin {
+    display: flex;
+    flex-direction: column;
+    margin-right: 585px;
+    gap: 15px;
+    
+    
+    /* display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(5, 152, 98);
+    color: rgb(255, 255, 255);
+    border-radius: 7px;
+font-size: 18px;
+width: 304.390625px */
+
+}
+.W3Schools-Spaces{
+    background-color: rgb(255, 255, 255);
+}
+.W3Schools-Spaces-ichi{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+gap: 40px;
+    height: 1019.234375px;
+}
+.W3Schools-Spaces button{
+    background-color: rgb(5, 152, 98);
+    color: rgb(255, 255, 255);
+    width: 300px;
+    height: 53px
+}
+.W3Schools-Spaces-img{
+    height: 380.03125px;
+    font-size: 16px;
+    width: 850px;
+}
+
+    
+
+.become-plus-asosiy{
+    background-color: rgb(40, 42, 53);
+    height: 675.333313px;
+}
+.become-ichi{
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    align-items: center;
+    gap: 30px;
+    padding-top: 78px;
+    padding-left: 35px;
+padding-right: 35px;
+padding-bottom: 96px;
+/* border: 1px solid green; */
+}
+.become-ichi h1{
+    color: aliceblue;
+    font-size: 65px;
+}
+
+.p-img-ichi{
+    display: flex;
+    gap: 20px;
+    /* border: 1px solid red; */
+    padding: 5px 10px;
+}
+
+.for-asosiy{
+    /* border-bottom: 2px solid grey; */
+    display: flex;
+    background-color: rgb(40, 42, 53);;
+    height: 646.708313px;
+    justify-content: center;
+    /* align-items: center; */
+    /* width: 2016px; */
+}
+.for-p-ichi{
+     display: flex;
+    
+    color: rgb(255, 255, 255);
+    gap: 20px;
+}
+.for-chap{
+border: 1px solid red;
+flex: 1;
+display: flex;
+flex-direction: column;
+align-items: center;
+justify-content: center;
+gap: 30px;
+padding-left: 300px;
+
+
+
+}
+.for-p-ong{
+    border: 1px solid greenyellow;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    /* align-items: center; */
+    justify-content: center;
+   padding-right: 200px;
+   /* margin-left: 30px; */
+    
+    
+}
+.for-p-ong img{
+    height: 338.666656px;
+    width: 431.1875px;
+   
+    
+}
+.color-picker{
+    background-color: rgb(243, 236, 234);
+    height: 460px;
+     
+}
+.color-picker div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* justify-content: center; */
+    gap: 30px;
+   padding-top: 78px;
+   padding-bottom: 95px;
+}
+
+.code-game{
+    background-color: rgb(150, 212, 212);
+    height: 630.625px;
+    
+}
+
+.code-game div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding: 90.71875px 90.71875px;
+}
+
+.code-game h1{
+    font-size: 48px;
+    color: black;
+}
+.code-game p{
+    font-size: 32px;
+     color: black;
+}
+
+.code-game button{
+    background-color: black;
+    color: aliceblue;
+    border-bottom-left-radius: 25px;
+}
+
+.exercises{
+    background-color: rgb(40, 42, 53);
+    height: 571.1875px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 40px;
+}
+.exercises h1{
+    font-size: 65px;
+    color: rgb(255, 255, 255);
+}
+.exercises p{
+    text-align: center;
+    font-size: 20px;
+    color: rgb(255, 255, 255);
+}
+.exercises-button{
+  
+    display: flex;
+    gap: 50px;
+    border-radius: 7px;
+    
+    
+
+}
+
+.web-templates{
+    background-color: rgb(231, 233, 235);
+    height:824.1875px;
+    /* width: 3024px; */
+}
+
+.web-templates div{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    padding-bottom: 90px;
+padding-left: 24px;
+padding-right: 24px;
+    padding-top: 64px;
+}
+.web-templates h1{
+    font-size: 65px;
+    color: black;
+}
+
+.web-templates p{
+    font-size: 20px;
+    color: black;
+}
+
+.web-templates img{
+    height: 375px;
+    width: 980px;
+}
+.web-templates button{
+width: 724.5px;
+height: 62px;
+background-color: black;
+color: aliceblue;
+font-size: 20px;
+}
+
+.Kickstart{
+    display: flex;
+    background-color: rgb(40, 42, 53);
+    height: 490px;
+    /* width: 3024px; */
+    
+}
+
+.Kickstart-chap{
+     /* border: 1px solid green; */
+    flex: 3;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    /* padding-left: -50px; */
+    
+}
+.Kickstart-chap button{
+    gap: 10px; 
+    background-color: rgb(5, 152, 98);
+     color: aliceblue;
+     height: 50px;
+     width: 200px;
+     border-radius: 25px;
+}
+.Kickstart-chap h1{
+    font-size: 62px;
+    color: rgb(255, 192, 199);
+}
+
+.Kickstart-chap p{
+    font-size: 52px;
+    color: rgb(255, 192, 199);
+}
+.Kickstart-chap button{
+    /* background-color: rgb(5, 152, 98);  */
+    color: aliceblue;
+    cursor: pointer;
+}
+
+
+
+.Kickstart-ong{
+    /* border: 1px solid red; */
+    flex: 2;
+
+display: flex; 
+align-items: end;
+/* 
+justify-content: center; */
+
+}
+
+
+
+
+.howto-section{
+   background-color: rgb(255, 255, 255);
+display: flex;
+height: 893.333313px;
+}
+
+.howto-section-chap{
+    
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+     
+    
+}
+
+/* .howto-section-ong{
+     border: 1px solid black;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+   
+    justify-content: center;
+    width: 50px;
+} */
+.howto-buton button{
+    height: 62px;
+    width: 466px;
+    font-size: 20px;
+     background-color: rgb(35, 39, 51);
+     color: aliceblue;
+}
+.howto-buton button:hover{
+     background-color: rgb(4, 170, 109);
+}
+
+.loyxa-oxiri{
+    background-color: rgb(40, 42, 53);
+   height: 200px;
+  
+}
+.loyxa-oxiri-ichi{
+ color: white;
+ display: flex;
+ padding: 13px 10px;
+ align-items: center;
+ justify-content: center;
+ gap: 40px;
+}
+.loyxa-oxiri-ichi div{
+    color: rgb(255, 244, 163);
+    font-size: 15px;
+    padding: 40px 60px;
+}
+.loyxa-oxiri-ichi-p{
+    display: flex;
+    flex-direction: column;
+    /* justify-content: center; */
+    padding-right: 200px;
+    align-items: center;
+  color: white;
+}
+.loyxa-oxiri-p{
+  display: grid;
+  grid-template-areas: "a a a a";
+  background-color: aliceblue;
+  height: 350px;
+  border-top: 3px solid rgb(40, 42, 53);
+justify-content: space-evenly;
+ background-color: rgb(40, 42, 53);
+ text-align: center;
+padding-top: -20px;
+
+
+}
+.loyxa-oxiri-p h1{
+padding-bottom: 15px;
+color: rgb(221, 221, 221);
+}
+.loyxa-oxiri-p p{
+    color: rgb(221, 221, 221);
+}
+.conteynr-end{
+    height: 250px;
+    background-color: rgb(40, 42, 53);
+    display: flex;
+    justify-content: center;
+}
